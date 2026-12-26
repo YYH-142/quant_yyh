@@ -1,0 +1,33 @@
+{
+  "commit": "cd8b2d04b286a6b6b2ec43d7cf738950afbc2a17",
+  "sha256": {
+    ".gitignore": "7b3152cb2655c4a2cf82e1606bff194f75f9949980df149ff9e8b48e2f3a07c0",
+    "AGENTS.md": "e252ee22aa98694d0d89f673226880db9fd9cebaa2fbab0b51c38e754b672ad2",
+    "README.md": "df00ee637022f12e0491079bafdc651d9ef02ad0e87e06dad8e04da485e255a2",
+    "config.toml": "7a7f6be8c72a620233a429141ddc84e3e2de63625d448229a29854270713e8ea",
+    "data/demo.csv": "c12523ca75a6c787de1586e616f7e2574448a41fcb733bd5ff4f19dd8f1707cb",
+    "data/generate.py": "ea12a4716d6e995e5d7b8c0fc9b6bf5a3e8530d51133a183426c032099fbf55d",
+    "example/report.png": "7c0308c5b8375cba8ed8cd51e69ac3936ee77bfbe6e8bd61a27c7af2c9e41484",
+    "example/summary.json": "b2dff2e7e6db68ba093e6c06ec31246d69f702c61b3098d101474a4baa6b2d54",
+    "prompts/quant-deep-analysis.md": "a63b56aa3d004ca3a58bb58303a437ede197b83ef29e798581648572b5e225d9",
+    "pyproject.toml": "fb1b5fa30ae9667642b4fec11b9d7aaa74fffee9c935bc65ab9144c3b2b61963",
+    "quantlab/__init__.py": "43a4dd89c64f91baf46d0787b6437306a9633747dd1bdd9665c5fe19d007ac45",
+    "quantlab/__main__.py": "f79f23e5546bd53e84d62325273f92acb883ba2c2a7a61bfc30ecaa31d6aad60",
+    "quantlab/config.py": "c9e66d2001bedf53288a21ca8293585bfa73b31ecfad5f39b976dce0009eb8a5",
+    "quantlab/data.py": "fcbc2cdd9f29cb6cd93153004e37f678010b22a4c9062a0ba20d441f3068e3fd",
+    "quantlab/default.toml": "db9736a318d8b5ad5d34002ff0114c4929cb02bcfe84767facff448bf2db8073",
+    "quantlab/engine.py": "9f98702908dd25167c65229b1b43fa748dac1a7957f54befc76660d9b736c0a1",
+    "quantlab/execution.py": "f01a18adf347a2dc1d061b0c40f94ac322b477a7530b55961bde3031fac5f175",
+    "quantlab/factors.py": "2e0ccf3c73c4f7a93234a5abae38f50ba49713eb10b27b48d0d3b3a2a1d92a78",
+    "quantlab/metrics.py": "23e27a2df9f90c0c056165de0de7d913605950fa7aed8b487c6a69ed2a5311f0",
+    "quantlab/plot.py": "03e8bfcf9da13da94fe3b992da9054622829762243573e53817ac83a85d908ce",
+    "quantlab/portfolio.py": "d6bd827307ffa68379e84b3a34d629542817d820b5e2fcf32395bf29833b4f58",
+    "quantlab/research.py": "a801815e94176154ef611a862b82896866aad13b86f59f0b83c052976ac0bee5",
+    "quantlab/strategies/__init__.py": "4bdf5fef3a9e54a74432d1a963b506a9df5d16b9b493b186c1a34aabea17663d",
+    "quantlab/strategies/momentum.py": "4f8352732e7f74935b935164f78bb0c9c784c5d78da4102bbb967af438fa2f02",
+    "quantlab/strategies/moving_average.py": "adca973c5ef3ade6c23b40d2c7cdbfece51cb0baed969a4d4fdebaee50d0e446",
+    "tests/conftest.py": "56a8871195b31ee82e922ae3ebd745227d570f1c7b9091d30dc25921d3ca234c",
+    "tests/test_execution.py": "7b082114631ab7005c6a2ddfc0e6e4f95bacb7bbe9336acfb7cb62982fde7be2",
+    "tests/test_research.py": "d7d18ee87b81eda1339477254b060caf61eb92bd8666d585939d67d788db689a"
+  }
+}

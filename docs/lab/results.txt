@@ -1,0 +1,79 @@
+数据 1761 587 3 0 0
+            low     high     volume
+symbol
+SIM_A   18.2610  23.7672  296982837
+SIM_B   10.1162  30.8965  290275295
+SIM_C   36.0696  65.3442  296139701
+前三个实际收盘与样本波动 [20.064, 19.861, 20.0167] 0.012697592852262771
+末日价格扰动前历史一致 2 种策略 × 3 种资产数
+对账与双模式一致 {'filled': 720, 'partial': 19}
+各表行数与期末挂单 522 1566 739 2
+首日订单
+   created   datetime symbol  requested  filled     price       fee  realized_pnl status    reason note   cash_after
+2023-01-02 2023-01-03  SIM_A       2189    2189 22.761551 14.947511           0.0 filled rebalance      50160.016475
+2023-01-02 2023-01-03  SIM_C       1219    1219 41.078314 15.022339           0.0 filled rebalance         70.529345
+首次决策
+  datetime symbol  units  avg_cost  value  weight  target  next_order    reason
+2023-01-02  SIM_A      0       0.0    0.0     0.0     0.5        2189 rebalance
+2023-01-02  SIM_B      0       0.0    0.0     0.0     0.0           0 rebalance
+2023-01-02  SIM_C      0       0.0    0.0     0.0     0.5        1219 rebalance
+5 {'SIM_A': 22.497, 'SIM_B': 25.00758, 'SIM_C': 39.93696}
+20 {'SIM_A': 22.44326, 'SIM_B': 26.26942, 'SIM_C': 38.77567}
+策略 参数 值 信号集合变化期数 成交笔数 双边换手 累计收益% 最大回撤% 夏普
+按决策日集合是否变化分笔数 3 {False: 554, True: 197}
+moving_average short 3 100 751 66.17 23.39 10.75 0.741
+按决策日集合是否变化分笔数 5 {False: 591, True: 148}
+moving_average short 5 74 739 49.39 44.23 10.52 1.399
+按决策日集合是否变化分笔数 10 {False: 627, True: 123}
+moving_average short 10 64 750 42.54 48.14 12.02 1.494
+moving_average long 10 140 805 96.17 13.41 10.92 0.407
+moving_average long 20 74 739 49.39 44.23 10.52 1.399
+moving_average long 60 36 679 24.44 19.3 16.1 0.61
+momentum lookback 10 166 779 118.74 16.49 12.27 0.508
+momentum lookback 30 76 688 50.55 47.18 10.94 1.456
+momentum lookback 60 67 684 47.85 3.4 14.69 0.03
+momentum threshold -0.02 61 784 43.02 51.1 9.26 1.535
+momentum threshold 0 76 688 50.55 47.18 10.94 1.456
+momentum threshold 0.02 73 579 45.94 33.31 11.81 1.104
+momentum top_k 0 88 707 58.37 41.1 11.53 1.298
+momentum top_k 1 38 482 33.97 35.07 10.45 1.139
+momentum top_k 2 76 688 50.55 47.18 10.94 1.456
+双零成本权益与笔数 147833.997 748
+compare
+      strategy                                     parameters   sharpe
+      momentum {"lookback": 30, "threshold": 0.0, "top_k": 2} 1.126702
+moving_average                       {"long": 20, "short": 5} 0.973099
+留出 momentum 132 0.1720950039475979
+grid
+      strategy                parameters    sharpe
+moving_average {"long": 20, "short": 10}  1.103337
+moving_average  {"long": 20, "short": 5}  0.973099
+moving_average  {"long": 40, "short": 5}  0.881814
+moving_average {"long": 40, "short": 10}  0.836759
+moving_average {"long": 60, "short": 10}  0.174318
+moving_average  {"long": 60, "short": 5} -0.072348
+留出 moving_average 132 0.1835896942784523
+手算交易
+  datetime symbol  units  avg_cost  value  weight  target  next_order    reason
+2024-01-01      A      0    0.0000    0.0 0.00000     0.0           0 rebalance
+2024-01-02      A      0    0.0000    0.0 0.00000     1.0         100 rebalance
+2024-01-03      A     80   11.2211  720.0 0.87558     0.0         -80 rebalance
+2024-01-04      A      0    0.0000    0.0 0.00000     0.0           0 rebalance
+   created   datetime symbol  requested  filled  price   fee  realized_pnl  status    reason             note  cash_after
+2024-01-02 2024-01-03      A        100      80  11.11 8.888         0.000 partial rebalance cash_or_position     102.312
+2024-01-03 2024-01-04      A        -80     -80  11.88 9.504        43.208  filled rebalance                     1043.208
+              equity      cash    return  drawdown  turnover  halted    benchmark
+datetime
+2024-01-01  1000.000  1000.000  0.000000  0.000000  0.000000   False  1000.000000
+2024-01-02  1000.000  1000.000  0.000000  0.000000  0.000000   False  1111.111111
+2024-01-03   822.312   102.312 -0.177688  0.177688  0.888800   False  1000.000000
+2024-01-04  1043.208  1043.208  0.268628  0.000000  1.155766   False  1000.000000
+跳空后真实权重 1.0
+调仓日与预热冲突 [[0.0, 0.0], [1.0, 0.0], [1.0, 0.0]]
+同时买入分配 [['A', 50, 50], ['B', 50, 0]]
+直接重复交付同一回报 {'A': 20} 800.0
+整手修正 99.99999999999999 100 10
+声明日线却有60天间隔 2
+特征 [[10.0, nan, nan, nan], [12.0, 0.19999999999999996, 11.0, nan], [9.0, -0.25, 10.5, 0.31819805153394637]]
+字节码 ['RESUME', 'LOAD_FAST', 'LOAD_ATTR', 'LOAD_GLOBAL', 'LOAD_FAST', 'CALL', 'LOAD_CONST', 'KW_NAMES', 'CALL', 'RETURN_VALUE']
+布局 (3, 2) float64 (16, 8) (8, 16) True False False
