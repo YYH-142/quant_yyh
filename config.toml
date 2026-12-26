@@ -1,0 +1,48 @@
+# 日常调参只需改这个文件。完整参数表见 quantlab/default.toml。
+strategy = "moving_average"        # 也可填 momentum
+mode = "backtest"                  # backtest / paper / compare / grid
+
+[market]
+csv = "data/demo.csv"             # 相对本文件，随项目提供的合成数据
+symbols = []                       # 空列表选全部，例如 ["SIM_A", "SIM_B"]
+benchmark = ""                    # 留空即期初等额买入并持有
+start = "2023-01-02"             # 留空从首行开始，更早的数据可以预热指标
+end = ""
+
+[account]
+initial_cash = 100000.0
+commission = 0.0003               # 单边 3 个基点
+slippage = 0.0002                 # 买贵、卖便宜，各 2 个基点
+lot = 1                            # 交易单位，按标的改为 100 等
+
+[strategies.moving_average]
+short = 5
+long = 20
+
+[strategies.momentum]
+lookback = 30
+threshold = 0.0
+top_k = 2                         # 0 为保留所有通过阈值的标的
+
+[portfolio]
+method = "equal"                  # equal / fixed / inverse_vol
+rebalance_every = 1               # 每隔多少根行情柱调仓
+
+[risk]
+max_asset = 0.6                   # 单个标的的目标权重上限
+max_gross = 1.0                   # 总目标仓位上限，禁止杠杆
+stop_loss = 0.0                   # 0 表示关闭，例如 0.08
+max_drawdown = 0.0                # 触发后下期清仓，本次实验不再买入
+
+[research]
+test_start = "2024-07-01"        # compare/grid 从此日开始留出验证
+[grid.moving_average]
+short = [5, 10]
+long = [20, 40, 60]
+[grid.momentum]
+lookback = [20, 40, 60]
+top_k = [1, 2]
+
+[output]
+directory = "outputs"
+plot = true                       # 无图表环境可改为 false

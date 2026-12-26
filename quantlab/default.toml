@@ -1,0 +1,53 @@
+# 内置默认值。优先在项目根目录的 config.toml 中覆盖。
+mode = "backtest"
+strategy = "moving_average"
+
+[market]
+csv = "data/demo.csv"
+symbols = []
+benchmark = ""
+frequency = "1D"                  # 原始柱间距，不自动重采样
+start = ""
+end = ""
+
+[account]
+initial_cash = 100000.0
+commission = 0.0003
+slippage = 0.0002
+lot = 1
+max_fill = 0                      # 单标的每次最多成交多少单位，0 不限
+
+[portfolio]
+method = "equal"
+fixed_weight = 0.2                # fixed 每个入选资产的目标仓位
+vol_window = 20                   # inverse_vol 波动率窗口
+rebalance_every = 1
+
+[risk]
+max_asset = 1.0
+max_gross = 1.0
+stop_loss = 0.0
+max_drawdown = 0.0
+
+[strategies.moving_average]
+short = 5
+long = 20
+
+[strategies.momentum]
+lookback = 30
+threshold = 0.0
+top_k = 0
+
+[metrics]
+periods = 252                     # 年化期数，与数据频率配套
+risk_free = 0.02                  # 年有效无风险利率，仅用于夏普
+
+[research]
+test_start = ""                   # 比较或网格搜索时必须明确指定
+compare = ["moving_average", "momentum"]
+
+[grid]
+
+[output]
+directory = "outputs"
+plot = false
